@@ -1,0 +1,17 @@
+.container {
+    max-width: 952px;
+    height: 500px;
+    display: flex;
+}
+
+.image {
+    width: 500px;
+    height: auto;
+    background-image: url(../../assets/images/charly.png);
+    background-size: cover;
+    flex-shrink: 0;
+}
+
+.text {
+    max-width: 351px;
+}

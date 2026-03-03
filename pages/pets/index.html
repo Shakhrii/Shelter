@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../../assets/icons/favicon-16x16.png" sizes="16x16">
+    <link rel="icon" type="image/png" href="../../assets/icons/favicon-32x32.png" sizes="32x32">
+    <link rel="stylesheet" href="normalize.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Shelter</title>
+</head>
+<body>
+    <div class="overlay">
+    </div>
+    <div class="header-wrapper">
+        <header class="container header">
+            <nav class="nav">
+                <div class="logo">
+                    <a class="logo__link" href="../../pages/main/"><h1 class="logo__title">Cozy House</h1></a>
+                    <p class="logo__subtitle">Shelter for pets in Boston</p>
+                </div>
+                <ul class="menu">
+                    <li class="menu__item"><a href="../../pages/main/">About the shelter</a></li>
+                    <li class="menu__item menu__item-active"><a href="#">Our pets</a></li>
+                    <li class="menu__item"><a href="../../pages/main/index.html#help">Help the shelter</a></li>
+                    <li class="menu__item"><a href="#contacts">Contacts</a></li>
+                </ul>
+                <button class="menu-burger__btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </header>
+        <main>
+            <div class="our-friends-wrapper">
+                <section class="our-friends">
+                    <h2 class="subtitle our-friends__subtitle">Our friends who<br>are looking for a house</h2>
+                    <ul class="pets-list"></ul>
+                    <ul class="our-friends__paginator">
+                        <li class="paginator__item paginator__left-last paginator__item-inactive">
+                           <div class="paginator__left-last-icon paginator_icon paginator__icon">
+                                <span class="paginator__left-last-num paginator__num noselect">&lt;&lt;</span>
+                            </div>
+                        </li>
+                        <li class="paginator__item paginator__left paginator__item-inactive">
+                            <div class="paginator__left-icon paginator_icon paginator__icon">
+                                <span class="paginator__left-num paginator__num noselect">&lt;</span>
+                            </div>
+                        </li>
+                        <li class="paginator__item paginator__current">
+                            <div class="paginator__current-icon paginator_icon paginator__icon">
+                                <span class="paginator__current-num paginator__num noselect">1</span>
+                            </div>
+                        </li>
+                        <li class="paginator__item paginator__right paginator__item-active">
+                            <div class="paginator__right-icon paginator__icon">
+                                <span class="paginator__right-num paginator__num noselect">&gt;</span>
+                            </div>
+                        </li>
+                        <li class="paginator__item paginator__right-last paginator__item-active">
+                            <div class="paginator__right-last-icon paginator__icon">
+                                <span class="paginator__right-last-num paginator__num noselect">&gt;&gt;</span>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+            <div class="footer-wrapper">
+                <footer class="footer">
+                    <div class="footer__content">
+                        <div class="contact" id="contacts">
+                            <h2 class="subtitle contact__subtitle">For questions and suggestions</h2>
+                            <ul class="contact-list">
+                                <li class="contact-list__item">
+                                    <a class="contact-list__link" href="mailto:email@shelter.com">
+                                        <img class="contact-list__img" src="../../assets/images/icon-email.svg" alt="email icon">
+                                        <span>email@shelter.com</span>
+                                    </a>
+                                </li>
+                                <li class="contact-list__item">
+                                    <a class="contact-list__link" href="tel:+136745677554">
+                                        <img class="contact-list__img" src="../../assets/images/icon-phone.svg" alt="phone icon">
+                                        <span>+13 674 567 75 54</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="address">
+                            <h2 class="subtitle address__subtitle">We are waiting for your visit</h2>
+                            <ul class="address-list">
+                                <li class="address-list__item">
+                                    <a class="address-list__link" href="https://www.google.ru/maps/place/Saint-Petersburg" target="_blank">
+                                        <img class="address-list__img" src="../../assets/images/icon-marker.svg" alt="marker icon">
+                                        <span class="address__name">1 Central Street, Boston (entrance from the store)</span>
+                                    </a>
+                                </li>
+                                <li class="address-list__item">
+                                    <a class="address-list__link" href="https://www.google.ru/maps/place/Saint-Petersburg" target="_blank">
+                                        <img class="address-list__img" src="../../assets/images/icon-marker.svg" alt="marker icon">
+                                        <span class="address__name">18 South Park, London</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <img class="footer__img" src="../../assets/images/footer-puppy.png" alt="puppy">
+                    </div>
+                </footer>
+            </div>
+        </main>
+    </div>
+    <script src="../../js/menu.js"></script>
+    <script src="../../js/popup.js"></script>
+    <script src="../../js/pagination.js"></script>
+</body>
+</html>
